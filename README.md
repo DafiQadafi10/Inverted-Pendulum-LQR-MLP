@@ -14,13 +14,19 @@ The MLP architecture, forward propagation, backpropagation, ReLU activation, and
 ## 3. How to Run
 
 1. Download the repository by clicking **Code → Download ZIP**.
-2. Extract the ZIP file.
+2. Extract the downloaded ZIP file.
 3. Open MATLAB.
 4. Set the MATLAB Current Folder to the extracted repository folder.
-5. Open the main MATLAB script (.m).
-6. Click **Run** and wait until the training, simulation, and visualization processes are completed.
+5. Open `EL4033_LQR_MLP_nonlinear_Fmax1N.m`.
+6. Click **Run** or execute the following command in the MATLAB Command Window:
 
-All processes are integrated into a single MATLAB script. No external dataset or pretrained model is required.
+```matlab
+run('EL4033_LQR_MLP_nonlinear_Fmax1N.m')
+```
+
+7. Wait until the MLP training, closed-loop simulation, performance evaluation, and animation are completed.
+
+All processes are executed automatically within a single MATLAB script. No external dataset or pretrained model is required.
 
 ## 4. Simulation Configuration
 
